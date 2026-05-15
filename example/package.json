@@ -12,7 +12,7 @@
     "deploy": "vercel --prod"
   },
   "dependencies": {
-    "next": "^10.0.5",
+    "next": "^15.5.18",
     "notion-client": "^4.6.2",
     "notion-utils": "^4.6.2",
     "react": "^17.0.1",
